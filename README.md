@@ -9,7 +9,7 @@ Ward-Beck Systems sub-assembly SA14-284. A circuit-board assembly used inside mo
 
 ## Boards
 
-- `14-284 - SA14-284`
+- [14-284 - SA14-284](https://wardbecksystems.github.io/WBSps.ca/Engineering/PCB/14-284%20-%20SA14-284/)
 
 ## Variants
 
